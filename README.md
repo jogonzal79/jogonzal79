@@ -40,12 +40,14 @@ Jira • Azure DevOps • Git • Jenkins • Agile/Scrum • Test Strategy
 
 ### Certifications
 
-- **Blockchain Fundamentals** (Chainlink Labs, 2025)
-- **Software Testing Fundamentals** (AICS ASTFC, 2024)
-- **Project Manager Certified** (IO4PM, 2021)
-- **Scrum Master & Product Owner** (Scrum Institute, 2021)
-- **Six Sigma Yellow Belt** (2021)
-- **English C1 Advanced** (EF SET, 2020)
+- [**Certified Playwright Testing Subject Matter Expert**](https://www.credly.com/badges/9c4ad395-1bb9-46b8-acba-670b1a893c28) (Edchart INC, 2025)
+- [**Blockchain Fundamentals**](https://www.credly.com/badges/acda3236-8fae-489e-b638-2c0ee81100c4/public_url) (Chainlink Labs, 2025)
+- [**Software Testing Fundamentals**](https://badgr.com/public/assertions/virp9tnjRPOV2gzfHUY6kw?identity__email=jogonzal79@gmail.com) (AICS ASTFC, 2024)
+- [**Project Manager Certified**](https://www.io4pm.org/badges/21475595841184) (IOAPM, 2021)
+- [**Product Owner**](https://www.scrum-institute.org/badges/09318910751026) (Scrum Institute, 2021)
+- [**Scrum Master**](https://www.scrum-institute.org/badges/14515206868760) (Scrum Institute, 2021)
+- [**Six Sigma Yellow Belt**](http://81cd1176253f3f59d435-ac22991740ab4ff17e21daf2ed577041.r77.cf1.rackcdn.com/Certificate/SixSigmaYellowBelt-JonathanGonzalez-828505.pdf) (2021)
+- [**English C1 Advanced**](https://cert.efset.org/juFMUK) (EF SET, 2020)
 
 ---
 
